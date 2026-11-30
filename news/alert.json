@@ -1,9 +1,9 @@
 {
-  "active": false,
-  "title": "Apple services disruption — recovery reported",
+  "active": true,
+  "title": "Southern Tier power outages",
   "level": "info",
-  "message": "Nov 17: Apple reported disruptions affecting iCloud sign-in, App Store and other services following an internal update. Apple said many systems had recovered and it was restoring remaining services. Check Apple's System Status for current availability. No Corning–Elmira-specific impact confirmed.",
-  "observedAt": "2026-11-17T22:35:00-05:00",
-  "expiresAt": "2026-11-17T22:35:00-05:00",
-  "url": "https://www.apple.com/support/systemstatus/"
+  "message": "Nov 30, 2:35 PM EST: NYSEG reports 1,360 customers without power in Chemung County, 97 in Steuben and 111 in Schuyler. Local internet and equipment may be affected; ISP outages are not confirmed. Check NYSEG for current restoration information.",
+  "observedAt": "2026-11-30T14:35:00-05:00",
+  "expiresAt": "2026-11-30T23:15:00-05:00",
+  "url": "https://ebiz1.nyseg.com/OutageReports/NYSEG.html"
 }
