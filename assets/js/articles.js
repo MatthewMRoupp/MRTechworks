@@ -50,6 +50,9 @@
   }));
   const entries = [...base, ...extra].filter(item => item.title && item.href && labels[item.group]);
 
+  // Leave the static guide links in place when the article data fails to load.
+  if (!entries.length) return;
+
   const byId = id => document.getElementById(id);
   const grid = byId("articleResults");
   const search = byId("articleSearch");
