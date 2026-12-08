@@ -1,9 +1,9 @@
 {
-  "active": false,
-  "title": "Southern Tier power outages — substantial restoration",
+  "active": true,
+  "title": "Localized Southern Tier power outages",
   "level": "info",
-  "message": "Nov 30, 11:05 PM EST: NYSEG reports 48 customers without power across its service territory, down from 4,413 earlier today. Steuben County has 19 remaining; Chemung is no longer listed. Localized outages remain.",
-  "observedAt": "2026-11-30T23:05:00-05:00",
-  "expiresAt": "2026-11-30T23:05:00-05:00",
+  "message": "Dec 8, 7:50 AM EST: NYSEG reports 28 customers without power in Steuben County and 89 in Chemung County (3,376 across its service territory). These are localized reports, not a region-wide internet outage. Check NYSEG for current restoration estimates.",
+  "observedAt": "2026-12-08T07:50:00-05:00",
+  "expiresAt": "2026-12-08T12:00:00-05:00",
   "url": "https://ebiz1.nyseg.com/OutageReports/NYSEG.html"
 }
