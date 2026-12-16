@@ -4069,6 +4069,54 @@
       ],
       "editorialReviewRequired": true,
       "noBrandEndorsement": true
+    },
+    {
+      "filename": "microsoft-365-apps-update-channel-stuck-december-2026.svg",
+      "path": "/assets/images/article-library/editorial-posters/microsoft-365-apps-update-channel-stuck-december-2026.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-16",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "tech",
+      "title": "Microsoft 365 Apps update channel stuck? Check the Office build first",
+      "alt": "Three update channels converging on one Office build",
+      "articleUrl": "/news/microsoft-365-apps-update-channel-stuck-december-2026/",
+      "fileSHA256": "84d9d8f25ce5190b2426b5dfe658bde39261cad01aa5876439aad105bb03f80f"
+    },
+    {
+      "filename": "steam-winter-sale-december-2026.svg",
+      "path": "/assets/images/article-library/editorial-posters/steam-winter-sale-december-2026.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-16",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "gaming",
+      "title": "Steam Winter Sale 2026: dates and what to check before buying",
+      "alt": "A snowflake over a game controller and sale tag",
+      "articleUrl": "/gaming-news/steam-winter-sale-december-2026/",
+      "fileSHA256": "70092f2a7abbe14c6e578e9c52067ab7ca33a6ccf7b5fc63036b71428e23ff1f"
+    },
+    {
+      "filename": "windows-file-history-test-restore.svg",
+      "path": "/assets/images/article-library/editorial-posters/windows-file-history-test-restore.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-16",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "help",
+      "title": "Windows 11 File History: back up a folder and test one restore",
+      "alt": "A folder and external backup drive connected by a restore arrow",
+      "articleUrl": "/articles/windows-file-history-test-restore/",
+      "fileSHA256": "4fe9fac6fcbe1a4ac83600d107d75d5ca54dc441839b3f91844728eae1d7dcea"
     }
   ]
 }
