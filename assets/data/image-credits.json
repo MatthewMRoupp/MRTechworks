@@ -4117,6 +4117,54 @@
       "alt": "A folder and external backup drive connected by a restore arrow",
       "articleUrl": "/articles/windows-file-history-test-restore/",
       "fileSHA256": "4fe9fac6fcbe1a4ac83600d107d75d5ca54dc441839b3f91844728eae1d7dcea"
+    },
+    {
+      "filename": "firefox-162-0-1-startup-freeze.svg",
+      "path": "/assets/images/article-library/editorial-posters/firefox-162-0-1-startup-freeze.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-17",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "tech",
+      "title": "Firefox 162.0.1 fixes a Windows startup freeze",
+      "alt": "A browser window with a clock and checkmark",
+      "articleUrl": "/news/firefox-162-0-1-startup-freeze/",
+      "fileSHA256": "f256ee001fa890eaa7afbedb7c06db34bd34d564ef4eb275b5920890587aa632"
+    },
+    {
+      "filename": "nioh-3-bloody-insurrection-dlc.svg",
+      "path": "/assets/images/article-library/editorial-posters/nioh-3-bloody-insurrection-dlc.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-17",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "gaming",
+      "title": "Nioh 3: Bloody Insurrection is out on PS5 and Steam",
+      "alt": "An illustrated mountain pass beneath a purple moon",
+      "articleUrl": "/gaming-news/nioh-3-bloody-insurrection-dlc/",
+      "fileSHA256": "e1bf3cc3e1a20064c9fac9ef6de659528998ddcacc8fcb6061aa4cbb576339e3"
+    },
+    {
+      "filename": "windows-quick-assist-safe-screen-sharing.svg",
+      "path": "/assets/images/article-library/editorial-posters/windows-quick-assist-safe-screen-sharing.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-17",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "help",
+      "title": "Windows Quick Assist: share your screen without giving up control",
+      "alt": "Two computer windows with an eye symbol and a separate lock",
+      "articleUrl": "/articles/windows-quick-assist-safe-screen-sharing/",
+      "fileSHA256": "32b646ebbe802a825fa81fdc1a333457fc0837ead7da31205dd7c20c49a19d73"
     }
   ]
 }
