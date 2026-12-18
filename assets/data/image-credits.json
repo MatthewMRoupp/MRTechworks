@@ -4165,6 +4165,54 @@
       "alt": "Two computer windows with an eye symbol and a separate lock",
       "articleUrl": "/articles/windows-quick-assist-safe-screen-sharing/",
       "fileSHA256": "32b646ebbe802a825fa81fdc1a333457fc0837ead7da31205dd7c20c49a19d73"
+    },
+    {
+      "filename": "windows-legacy-bios-uefi-future-releases.svg",
+      "path": "/assets/images/article-library/editorial-posters/windows-legacy-bios-uefi-future-releases.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-18",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "tech",
+      "title": "Microsoft is dropping legacy BIOS boot in future Windows releases",
+      "alt": "A firmware chip beside a boot screen marked UEFI",
+      "articleUrl": "/news/windows-legacy-bios-uefi-future-releases/",
+      "fileSHA256": "2193e1705ae9aebc1619cc60cfd27292f2998035f612adcc70f86b3449bdab7f"
+    },
+    {
+      "filename": "ravenswatch-switch-2-physical-edition.svg",
+      "path": "/assets/images/article-library/editorial-posters/ravenswatch-switch-2-physical-edition.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-18",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "gaming",
+      "title": "Ravenswatch Switch 2: what to know about the boxed edition",
+      "alt": "A stylized raven above a game case and handheld console",
+      "articleUrl": "/gaming-news/ravenswatch-switch-2-physical-edition/",
+      "fileSHA256": "191c9660db1476e49a0fc12e775d52ee9253de902757f1e5b31461a770d90497"
+    },
+    {
+      "filename": "windows-11-laptop-battery-health-report.svg",
+      "path": "/assets/images/article-library/editorial-posters/windows-11-laptop-battery-health-report.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-18",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "help",
+      "title": "Windows 11 laptop battery report: read capacity, not charge",
+      "alt": "A laptop battery with separate design-capacity and full-charge bars",
+      "articleUrl": "/articles/windows-11-laptop-battery-health-report/",
+      "fileSHA256": "0e9d52c543fe018a65218a3abb28ee9be30cccbf27937260a617eeb6a886cac1"
     }
   ]
 }
