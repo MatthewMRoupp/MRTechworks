@@ -4213,6 +4213,54 @@
       "alt": "A laptop battery with separate design-capacity and full-charge bars",
       "articleUrl": "/articles/windows-11-laptop-battery-health-report/",
       "fileSHA256": "0e9d52c543fe018a65218a3abb28ee9be30cccbf27937260a617eeb6a886cac1"
+    },
+    {
+      "filename": "chromeos-december-18-security-update.svg",
+      "path": "/assets/images/article-library/editorial-posters/chromeos-december-18-security-update.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-19",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "tech",
+      "title": "ChromeOS December security update: check your Chromebook build",
+      "alt": "A Chromebook with an update arrow above its screen",
+      "articleUrl": "/news/chromeos-december-18-security-update/",
+      "fileSHA256": "8a471b2e83dba54941f720084e1fdf8503b2ecf28be6d245207be94db50e669f"
+    },
+    {
+      "filename": "palworld-side-by-side-epic-launch.svg",
+      "path": "/assets/images/article-library/editorial-posters/palworld-side-by-side-epic-launch.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-19",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "gaming",
+      "title": "Palworld Side by Side adds recruitable bosses and brings the game to Epic",
+      "alt": "Two original creature silhouettes beside a cabin",
+      "articleUrl": "/gaming-news/palworld-side-by-side-epic-launch/",
+      "fileSHA256": "2d28149d35e37de09c70e5215ead3274b04223e339d962fd56486acd3a670849"
+    },
+    {
+      "filename": "windows-11-test-microphone-input.svg",
+      "path": "/assets/images/article-library/editorial-posters/windows-11-test-microphone-input.svg",
+      "creditTo": "MR Techworks",
+      "creditLine": "Original vector illustration: MR Techworks",
+      "license": "MR Techworks original editorial artwork",
+      "sourceUrl": "",
+      "created": "2026-12-19",
+      "creationMethod": "Original programmatic SVG illustration with AI assistance",
+      "aiGenerated": true,
+      "category": "help",
+      "title": "Windows 11 microphone not working? Test it before changing apps",
+      "alt": "A microphone beside an audio input meter",
+      "articleUrl": "/articles/windows-11-test-microphone-input/",
+      "fileSHA256": "2d17d1a25e7c9f402fa55b6459b1357002dfbaf66833d388f9440e5005d2698c"
     }
   ]
 }
