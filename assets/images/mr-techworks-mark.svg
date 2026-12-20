@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68" role="img">
+  <title>MR Techworks</title>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.82" y2="1">
+      <stop stop-color="#0a4154"/><stop offset=".46" stop-color="#0c1a2b"/><stop offset="1" stop-color="#080d18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="100%" cy="19%" r="75%">
+      <stop stop-color="#e45d05"/><stop offset=".55" stop-color="#792600" stop-opacity=".48"/><stop offset="1" stop-color="#551b0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2=".15" y2="1">
+      <stop stop-color="#08f8fd"/><stop offset="1" stop-color="#00b6df"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2=".16" y2="1">
+      <stop stop-color="#ff9e1c"/><stop offset="1" stop-color="#ff5200"/>
+    </linearGradient>
+    <linearGradient id="ring">
+      <stop stop-color="#06c6ed"/><stop offset=".43" stop-color="#05f4fa"/>
+      <stop offset=".54" stop-color="#ffe555"/><stop offset="1" stop-color="#ff8400"/>
+    </linearGradient>
+  </defs>
+  <circle cx="34" cy="34" r="32.5" fill="url(#ink)"/>
+  <circle cx="34" cy="34" r="32.5" fill="url(#glow)"/>
+  <circle cx="34" cy="34" r="32.5" fill="none" stroke="url(#ring)" stroke-width="3"/>
+  <path d="M1.5 34A32.5 32.5 0 0 0 34 66.5" fill="none" stroke="url(#cyan)" stroke-width="3"/>
+  <path d="M34 66.5A32.5 32.5 0 0 0 66.5 34" fill="none" stroke="url(#orange)" stroke-width="3"/>
+  <g class="monogram">
+    <path fill="url(#cyan)" d="M12 40V18H18L23.5 27.7 29 18H35V40H30V25.8L23.5 36 17 25.8V40Z"/>
+    <path fill="url(#orange)" fill-rule="evenodd" d="M38 40V18H48.4Q57 18 57 25.6Q57 30.6 52.3 32.1L58 40H51.5L47 33H43.3V40ZM43.3 22.6V28.6H48.2Q51.7 28.6 51.7 25.5Q51.7 22.6 48.2 22.6Z"/>
+  </g>
+  <text x="34" y="51" text-anchor="middle" fill="white" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="8.3" letter-spacing="-.12">Techworks</text>
+  <style>
+    @media (max-width: 59px) {
+      text { display:none }
+      .monogram { transform:translate(-1px,5px) }
+    }
+  </style>
+</svg>

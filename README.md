@@ -11,7 +11,8 @@ This is a static GitHub Pages website. **Keep `index.html`, `style.css`, `CNAME`
 | --- | --- |
 | `index.html` | Homepage (must remain at root) |
 | `style.css` | Shared website styles |
-| `about/`, `services/`, `pricing/`, `business/`, `contact/`, `projects/`, `certifications/` | Pages; each route contains its own `index.html` |
+| `business/` | Redirects older links to the Business Solutions section of Services |
+| `about/`, `services/`, `pricing/`, `shop/`, `contact/`, `projects/` | Pages; each route contains its own `index.html` |
 | `articles/`, `news/`, `gaming-news/` | Published guides and news pages |
 | `assets/images/` | General site images, logos, backgrounds, badges |
 | `assets/images/article-library/` | Editorial illustrations and social crops |
