@@ -872,8 +872,8 @@ const articleImageUpdates = {
   },
 
   "internet-speed-vs-wifi-speed": {
-    image: "assets/images/ookla-internet-speed-test.png",
-    imageAlt: "Internet speed test results displayed on a screen"
+    image: "assets/images/article-library/editorial-posters/internet-speed-vs-wifi-speed.svg",
+    imageAlt: "A speedometer with an orange needle and a Wi-Fi symbol"
   },
 
   "home-network-security-checklist": {

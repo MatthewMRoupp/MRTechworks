@@ -22,7 +22,9 @@
             caption = document.createElement("figcaption");
             figure.appendChild(caption);
           }
-          if (caption.querySelector(".asset-media-credit") ||
+          const creditedInCaption = item.creditTo === "MR Techworks" &&
+            item.path.includes("/editorial-posters/") && /MR Techworks (?:vector )?illustration/i.test(caption.textContent);
+          if (creditedInCaption || caption.querySelector(".asset-media-credit") ||
               caption.textContent.includes(item.creditLine)) continue;
           const span = document.createElement("span");
           span.className = "asset-media-credit";
