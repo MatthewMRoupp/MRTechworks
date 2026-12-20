@@ -1,39 +1,3 @@
-/* Prefer one clear Articles link. The Article Library includes tech, gaming, help and project stories; preserve old URLs for direct links and no-JS visitors. */
-(() => {
-  document.querySelectorAll('.site-nav > ul').forEach((list) => {
-    list.querySelectorAll(':scope > li.nav-resources, :scope > li[data-resources-menu]').forEach(el => el.remove());
-    const topLinks = () => Array.from(list.querySelectorAll(':scope > li > a'));
-    let articleLink = topLinks().find(link => link.getAttribute('href') === '/articles/');
-    if (!articleLink) {
-      const item = document.createElement('li');
-      articleLink = document.createElement('a');
-      articleLink.href = '/articles/'; articleLink.textContent = 'Articles';
-      item.appendChild(articleLink);
-      const contact = topLinks().find(link => link.getAttribute('href') === '/contact/');
-      const about = list.querySelector(':scope > li.nav-dropdown');
-      list.insertBefore(item, about || (contact && contact.parentElement) || null);
-    }
-    if (/^\/(?:articles|news|gaming-news|projects)\//.test(location.pathname)) articleLink.setAttribute('aria-current','page');
-    topLinks().forEach(link => {
-      const href = link.getAttribute('href');
-      if (['/projects/','/gaming-news/','/news/'].includes(href)) link.parentElement.remove();
-    });
-    // Keep Certifications under About, rather than removing this route.
-    const aboutDetails = Array.from(list.querySelectorAll('.nav-dropdown details')).find(entry => entry.querySelector('.nav-dropdown-menu a[href="/about/"]'));
-    if (aboutDetails) {
-      const aboutMenu = aboutDetails.querySelector('.nav-dropdown-menu');
-      let cert = aboutMenu.querySelector('a[href="/certifications/"]');
-      if (!cert) {
-        cert = document.createElement('a'); cert.href='/certifications/'; cert.textContent='Certifications & Training';
-        const contact = aboutMenu.querySelector('a[href="/contact/"]');
-        if (contact) aboutMenu.insertBefore(cert,contact); else aboutMenu.append(cert);
-      }
-      if (location.pathname.startsWith('/certifications/')) {cert.setAttribute('aria-current','page');aboutDetails.classList.add('nav-current');}
-      list.querySelectorAll(':scope > li > a[href="/certifications/"]').forEach(link=>link.parentElement.remove());
-    }
-  });
-})();
-
 /* Compact mobile navigation: progressive enhancement keeps desktop and no-JS navigation intact. */
 (() => {
   document.querySelectorAll('.site-header .header-inner').forEach((header) => {
@@ -52,7 +16,6 @@
       header.classList.toggle('mobile-menu-open', open);
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
-      if (!open) nav.querySelectorAll('details[open]').forEach((details) => { details.open = false; });
     };
     toggle.addEventListener('click', () => setOpen(!header.classList.contains('mobile-menu-open')));
     nav.addEventListener('click', (event) => {
@@ -71,28 +34,6 @@
     if (desktop.addEventListener) desktop.addEventListener('change', reset);
     else desktop.addListener(reset);
     header.classList.add('mobile-menu-ready');
-  });
-})();
-
-/* Keyboard dismissal works on all devices; hover behavior is desktop-only. */
-(() => {
-  const hasHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  document.querySelectorAll('.site-nav .nav-dropdown details').forEach((menu) => {
-    menu.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && menu.open) {
-        menu.open = false;
-        menu.querySelector('summary')?.focus();
-        event.preventDefault();
-      }
-    });
-    if (!hasHover) return;
-    menu.addEventListener('mouseenter', () => { menu.open = true; });
-    menu.addEventListener('mouseleave', () => {
-      if (!menu.contains(document.activeElement) || !document.activeElement.matches(':focus-visible')) menu.open = false;
-    });
-    menu.addEventListener('focusout', (event) => {
-      if (!menu.contains(event.relatedTarget) && !menu.matches(':hover')) menu.open = false;
-    });
   });
 })();
 
